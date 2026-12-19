@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Panel · Veterinaria Toloza</title>
+  <meta name="theme-color" content="#2b7d9d">
+  <link rel="icon" href="../img/logo-chico.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="../img/logo-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/panel.css">
+</head>
+<body>
+  <div class="demo-aviso" id="demo-aviso" hidden>
+    <span><strong>Modo demo:</strong> los datos son de ejemplo y se guardan solo en este navegador.</span>
+    <button type="button" id="demo-reiniciar">Volver a los datos de ejemplo</button>
+  </div>
+
+  <!-- Entrada -->
+  <section class="acceso" id="acceso" hidden>
+    <form class="acceso__tarjeta" id="form-acceso">
+      <div class="marca"><img class="marca__logo" src="../img/logo-chico.jpg" alt="" width="44" height="44"><span><strong>Veterinaria Toloza</strong><small>Panel interno</small></span></div>
+      <h1>Entrar</h1>
+      <p class="acceso__ayuda">Usa el correo y la clave que te dieron.</p>
+      <label class="campo"><span>Correo</span><input type="email" name="correo" autocomplete="username" required></label>
+      <label class="campo"><span>Clave</span><input type="password" name="clave" autocomplete="current-password" required></label>
+      <p class="acceso__error" id="acceso-error" role="alert"></p>
+      <button class="boton boton--ancho" type="submit">Entrar</button>
+      <p class="acceso__demo" id="acceso-demo" hidden>Modo demo: entra con <b>admin@demo.cl</b> (todo el panel), <b>doctora@demo.cl</b> (lo que ve la doctora) o <b>peluqueria@demo.cl</b> (lo que ve peluquería). Cualquier clave sirve.</p>
+      <a class="acceso__volver" href="../">← Volver a la página</a>
+    </form>
+  </section>
+
+  <!-- Panel -->
+  <div class="app" id="app" hidden>
+    <aside class="app__menu" id="menu">
+      <div class="marca marca--menu"><img class="marca__logo" src="../img/logo-chico.jpg" alt="" width="44" height="44"><span><strong>Veterinaria Toloza</strong><small id="menu-rol"></small></span></div>
+      <nav class="app__nav" id="nav" aria-label="Secciones del panel"></nav>
+      <div class="app__usuario">
+        <span id="usuario-nombre"></span>
+        <button type="button" class="app__salir" id="salir"></button>
+      </div>
+    </aside>
+    <div class="app__fondo" id="menu-fondo"></div>
+    <main class="app__contenido">
+      <header class="app__barra">
+        <button type="button" class="boton-icono" id="menu-abrir" aria-label="Abrir menú"></button>
+        <strong id="barra-titulo"></strong>
+      </header>
+      <div class="vista" id="vista"></div>
+    </main>
+  </div>
+
+  <div class="avisos" id="avisos" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/config.js"></script>
+  <script src="../js/comun.js"></script>
+  <script src="../js/datos.js"></script>
+  <script src="../js/panel.js"></script>
+  <script src="../js/panel-inicio.js"></script>
+  <script src="../js/panel-ventas.js"></script>
+  <script src="../js/panel-comprobante.js"></script>
+  <script src="../js/panel-caja.js"></script>
+  <script src="../js/panel-stock.js"></script>
+  <script src="../js/panel-agendas.js"></script>
+  <script src="../js/panel-doctora.js"></script>
+  <script src="../js/panel-ficha.js"></script>
+  <script src="../js/panel-peluqueria.js"></script>
+  <script src="../js/panel-precios.js"></script>
+  <script src="../js/panel-pagos.js"></script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Veterinaria Toloza · Concepción</title>
+  <meta name="description" content="Veterinaria Toloza en Concepción: consultas, exámenes, peluquería canina y venta de alimentos y productos para mascotas.">
+  <meta name="theme-color" content="#2b7d9d">
+  <meta property="og:image" content="img/logo.jpg">
+  <link rel="icon" href="img/logo-chico.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="img/logo-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a href="#inicio" class="logo" aria-label="Veterinaria Toloza, inicio">
+        <img class="logo__imagen" src="img/logo-chico.jpg" alt="" width="48" height="48">
+        <span class="logo__texto"><small>Veterinaria</small><strong>Toloza</strong></span>
+      </a>
+      <nav class="menu" id="menu" aria-label="Secciones">
+        <a href="#servicios">Servicios</a>
+        <a href="#productos">Productos</a>
+        <a href="#informacion">Información</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+      <a class="boton boton--chico cabecera__cta" data-whatsapp="Hola, quiero pedir una hora en la veterinaria." href="#informacion">Pedir hora</a>
+      <button class="menu-boton" id="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span data-icono="menu"></span></button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="portada">
+      <div class="contenedor portada__grid">
+        <div class="portada__texto">
+          <p class="etiqueta">Veterinaria en Concepción</p>
+          <h1 data-negocio="eslogan">Cuidamos a tu mascota como parte de la familia</h1>
+          <p class="portada__bajada">Consultas, exámenes, peluquería y todo lo que necesitas para tu perro o gato, en un solo lugar y con atención cercana.</p>
+          <div class="portada__acciones">
+            <a class="boton" data-whatsapp="Hola, quiero pedir una hora en la veterinaria." href="#informacion"><span data-icono="mensaje"></span> Agendar por WhatsApp</a>
+            <a class="boton boton--claro" href="#productos">Ver productos</a>
+          </div>
+          <ul class="portada__datos">
+            <li><span data-icono="ubicacion"></span><span data-negocio="direccion"></span></li>
+            <li><span data-icono="reloj"></span><span data-negocio="horarioCorto"></span></li>
+          </ul>
+        </div>
+        <div class="portada__arte" aria-hidden="true">
+          <img class="arte__logo" src="img/logo.jpg" alt="" width="720" height="720">
+          <div class="arte__tarjeta arte__tarjeta--1"><span data-icono="estetoscopio"></span><div><strong>Consulta veterinaria</strong><small>Con hora agendada</small></div></div>
+          <div class="arte__tarjeta arte__tarjeta--2"><span data-icono="tijeras"></span><div><strong>Baño y peluquería</strong><small>Para todos los tamaños</small></div></div>
+          <div class="arte__tarjeta arte__tarjeta--3"><span data-icono="corazon"></span><div><strong>Alimentos y accesorios</strong><small>Retira en el local</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="servicios">
+      <div class="contenedor">
+        <div class="seccion__cabeza">
+          <p class="etiqueta">Servicios</p>
+          <h2>Todo para su salud y bienestar</h2>
+        </div>
+        <div class="servicios">
+          <article class="servicio"><span class="servicio__icono" data-icono="estetoscopio"></span><h3>Consultas</h3><p>Revisión general, controles, vacunas y seguimiento de cada paciente con su ficha.</p></article>
+          <article class="servicio"><span class="servicio__icono" data-icono="matraz"></span><h3>Exámenes</h3><p>Exámenes de sangre y perfiles para un diagnóstico más preciso.</p></article>
+          <article class="servicio"><span class="servicio__icono" data-icono="tijeras"></span><h3>Peluquería</h3><p>Baño, corte y peluquería completa para que tu mascota quede impecable.</p></article>
+          <article class="servicio"><span class="servicio__icono" data-icono="caja"></span><h3>Tienda</h3><p>Alimentos, antiparasitarios, higiene y accesorios para perros y gatos.</p></article>
+        </div>
+        <div class="precios" id="precios" hidden>
+          <h3>Valores de referencia</h3>
+          <div class="precios__grupos" id="precios-grupos"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--suave" id="productos">
+      <div class="contenedor">
+        <div class="seccion__cabeza">
+          <p class="etiqueta">Productos</p>
+          <h2>Lo que encuentras en la veterinaria</h2>
+          <p>Consulta disponibilidad por WhatsApp y retíralo en el local.</p>
+        </div>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+        <div class="productos" id="productos-lista"><p class="cargando">Cargando productos…</p></div>
+      </div>
+    </section>
+
+    <section class="seccion" id="informacion">
+      <div class="contenedor">
+        <div class="seccion__cabeza">
+          <p class="etiqueta">Información</p>
+          <h2>Horarios y contacto</h2>
+        </div>
+        <div class="info">
+          <article class="info__tarjeta">
+            <span class="info__icono" data-icono="reloj"></span>
+            <h3>Horario de atención</h3>
+            <ul class="horario" id="horario"></ul>
+          </article>
+          <article class="info__tarjeta">
+            <span class="info__icono" data-icono="telefono"></span>
+            <h3>Contacto</h3>
+            <ul class="contacto" id="contacto"></ul>
+          </article>
+          <article class="info__tarjeta info__tarjeta--destacada">
+            <span class="info__icono" data-icono="calendario"></span>
+            <h3>Atención con hora</h3>
+            <p>Para consultas y peluquería te recomendamos agendar. Escríbenos y te damos la primera hora disponible.</p>
+            <a class="boton boton--blanco" data-whatsapp="Hola, quiero pedir una hora en la veterinaria." href="#contacto"><span data-icono="mensaje"></span> Pedir hora</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion seccion--suave" id="ubicacion">
+      <div class="contenedor ubicacion">
+        <div class="ubicacion__texto">
+          <p class="etiqueta">Ubicación</p>
+          <h2>Te esperamos en Concepción</h2>
+          <p class="ubicacion__direccion"><span data-icono="ubicacion"></span><span data-negocio="direccion"></span></p>
+          <a class="boton" id="como-llegar" target="_blank" rel="noopener">Cómo llegar</a>
+        </div>
+        <div class="ubicacion__mapa">
+          <iframe id="mapa" title="Mapa de la ubicación de Veterinaria Toloza" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <div class="logo logo--pie"><img class="logo__imagen" src="img/logo-chico.jpg" alt="" width="48" height="48"><span class="logo__texto"><small>Veterinaria</small><strong>Toloza</strong></span></div>
+      <p>© <span id="anio"></span> Veterinaria Toloza</p>
+      <a href="panel/" class="pie__acceso">Acceso personal</a>
+    </div>
+  </footer>
+
+  <a class="whatsapp-flotante" data-whatsapp="Hola, tengo una consulta." href="#informacion" aria-label="Escríbenos por WhatsApp"><span data-icono="mensaje"></span></a>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/datos.js"></script>
+  <script src="js/publico.js"></script>
+</body>
+</html>
